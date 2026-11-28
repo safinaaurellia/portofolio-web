@@ -1,0 +1,334 @@
+
+
+/* =================================
+   1. GLOBAL STYLE
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: #F3F4F6;
+    color: #1E293B;
+    line-height: 1.7;
+}
+
+/* =================================
+   2. HEADER
+================================= */
+
+header {
+    background: linear-gradient(135deg, #2563EB, #7C3AED);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+    color: #EDE9FE;
+}
+
+/* =================================
+   3. NAVIGATION
+================================= */
+
+nav {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    padding: 18px;
+    box-shadow: 0 3px 15px rgba(37, 99, 235, 0.10);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: #6D28D9;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #2563EB;
+}
+
+/* =================================
+   4. MAIN CONTENT
+================================= */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+/* =================================
+   5. SECTION
+================================= */
+
+section {
+    background-color: #FFFFFF;
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 18px;
+    border: 1px solid #E5E7EB;
+    box-shadow: 0 5px 20px rgba(79, 70, 229, 0.07);
+}
+
+section h2 {
+    color: #6D28D9;
+    font-size: 25px;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #C4B5FD;
+    padding-bottom: 10px;
+}
+
+section p {
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+/* =================================
+   6. HOME
+================================= */
+
+#home {
+    text-align: center;
+    padding: 50px 30px;
+}
+
+#home h2 {
+    border: none;
+    font-size: 28px;
+    color: #2563EB;
+}
+
+#home img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #7C3AED;
+    margin-top: 20px;
+    box-shadow: 0 0 20px rgba(124, 58, 237, 0.18);
+}
+
+/* =================================
+   7. ABOUT
+================================= */
+
+#about {
+    border-left: 5px solid #2563EB;
+}
+
+/* =================================
+   8. PROJECT CARDS
+================================= */
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background: linear-gradient(145deg, #F3F4F6, #E0E7FF);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #C4B5FD;
+    transition: 0.3s ease;
+}
+
+.project-card h3 {
+    color: #6D28D9;
+    margin-bottom: 10px;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #7C3AED;
+    box-shadow: 0 8px 25px rgba(79, 70, 229, 0.15);
+}
+
+/* =================================
+   9. SKILLS TABLE
+================================= */
+
+#skills table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#skills th {
+    background: linear-gradient(135deg, #2563EB, #7C3AED);
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+#skills td {
+    padding: 14px;
+    text-align: center;
+    border: 1px solid #E5E7EB;
+}
+
+#skills tr:nth-child(even) {
+    background-color: #F3F4F6;
+}
+
+#skills tr:hover {
+    background-color: #E0E7FF;
+}
+
+/* =================================
+   10. CONTACT FORM
+================================= */
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#contact label {
+    font-weight: 600;
+    color: #6D28D9;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #C4B5FD;
+    border-radius: 9px;
+    background-color: #F9FAFB;
+    color: #1E293B;
+    font-family: inherit;
+    outline: none;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    border-color: #7C3AED;
+    box-shadow: 0 0 8px rgba(124, 58, 237, 0.2);
+}
+
+#contact textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#contact button {
+    background: linear-gradient(135deg, #2563EB, #7C3AED);
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 9px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#contact button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(79, 70, 229, 0.25);
+}
+
+/* =================================
+   11. FOOTER
+================================= */
+
+footer {
+    background: linear-gradient(135deg, #1E3A8A, #4C1D95);
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* =================================
+   12. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 45px 15px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        padding: 15px 10px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    section {
+        padding: 22px;
+        margin-bottom: 20px;
+    }
+
+    section h2 {
+        font-size: 21px;
+    }
+
+    #home h2 {
+        font-size: 23px;
+    }
+
+    #home img {
+        width: 160px;
+        height: 160px;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    #skills table {
+        font-size: 13px;
+    }
+
+    #skills th,
+    #skills td {
+        padding: 10px 5px;
+    }
+}
+
